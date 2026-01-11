@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.container {
+    max-width: 1600px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 20px;
+
+}
+
+:root {
+    --main-color: #3576C6;
+
+}
+
+.flex {
+    display: flex;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+
+}
+
+ul {
+    list-style: none;
+}
+
+/* ------------------------------header--------------------------------- */
+.header-sec1 {
+    display: flex;
+    text-align: center;
+    gap: 472px;
+    height: 101px;
+    align-items: center;
+
+    h5 {
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 130%;
+        color: #121212;
+        font-family: "Inter", sans-serif;
+        margin-left: 754px;
+    }
+
+}
+
+.img1 {
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
+
+}
+
+.header-menu {
+    gap: 68px;
+    margin-left: 150px;
+    align-items: center;
+
+    a {
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 130%;
+        color: #FFFFFF;
+    }
+}
+
+.header-sec2 {
+    background-color: #121212;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    gap: 578px;
+}
+
+.header-menu2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    p {
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 130%;
+        color: #FFFFFF;
+    }
+}
+
+/* ----------------------------sec1---------------------------------- */
+.sec1-wrap {
+    background-image: url(./images/Rectangle\ 31.png);
+    height: 850px;
+
+    p {
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 48px;
+        line-height: 130%;
+        padding-top: 554px;
+        text-align: center;
+
+    }
+
+    span {
+        color: #2B13B5;
+    }
+
+    button {
+        width: 249px;
+        height: 76px;
+        background-color: #2B13B5;
+        border-radius: 35px;
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 140%;
+        color: #F0F0F0;
+        margin: 40px auto;
+        display: block;
+    }
+}
+
+/* -----------------------------------------sec2 ----------------------------------------*/
+.sec-menu ul {
+    display: flex;
+    gap: 84px;
+    margin-top: 94px;
+    margin-bottom: 71px;
+    justify-content: center;
+
+    a {
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 130%;
+        color:#121212 ;
+    }
+    
+}
+.sec2-li:nth-child(1) a{
+    color: #2B13B5;
+    border-bottom: 2px solid #2B13B5 ;
+}
+.sec-grid{
+    display: grid;
+    grid-template-columns: repeat(4,310px);
+    grid-template-rows: repeat(2,487px);
+    justify-content: center;
+    column-gap: 20px;
+    row-gap: 61px;
+}
+.card{
+    p{
+      font-family: "Inter", sans-serif;
+      font-weight: 400;  
+      font-size: 16px;
+      line-height: 130%;
+      color: #121212;
+      margin-top: 10px;
+      margin-bottom: 10px;
+    }
+    span{
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 125%;
+        color: #121212;
+        text-align: right;
+        display: block;
+    }
+}
+/* -=---------------------------------------footer---------------------------- */
+.footer-wrap{
+    background-color: #121212;
+    height: 195px;
+    margin-top: 80px;
+    gap: 118px;
+     p{
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 130%;
+        color: #FFFFFF;
+        margin-top: 87px;
+     }
+     span{
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 130%;
+        color: #FFFFFF;
+        margin-left:150px ;
+        margin-right: 78px;
+        margin-top: 76px;
+     }
+}
